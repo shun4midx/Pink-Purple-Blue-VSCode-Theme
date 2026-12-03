@@ -1,5 +1,5 @@
 # Pink-Purple-Blue-VSCode-Theme
-This is a Pink/Purple/Blue VSCode Theme based off of the "Cyberpunk 2021" theme, except green is replaced with pink.
+This is a Pink/Purple/Blue VSCode Theme based off of the "Cyberpunk 2021" theme (v1.8.5, released in 2024), except green is replaced with pink.
 
 This is one of my favorite VSCode Themes I use, since I love this color palatte. I used to use Cyberpunk 2021 without these changes. Feel free to use my changes for personal use, by including it as part of your `settings.json` file. You need to install Cyberpunk 2021 first though. Also, preferably, you should install "Bracket Pair Colorization Toggler".
 
